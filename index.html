@@ -6,30 +6,30 @@
 <title>GridType PDU — Font Specimen &amp; Download</title>
 <style>
   :root{
-    --bg:#080a0d;
-    --panel:#0d1116;
-    --panel-2:#11161c;
-    --line:#222a33;
-    --line-soft:#192029;
-    --text:#e8eef2;
-    --muted:#82909d;
-    --dim:#56636f;
-    --acid:#c8ff3d;
-    --acid-dim:#8fbd2a;
+    --bg:#f3eda7;
+    --panel:#fdfbe8;
+    --panel-2:#f7f3cf;
+    --line:#c9c38a;
+    --line-soft:#e0dbaa;
+    --text:#1d1e17;
+    --muted:#5e604d;
+    --dim:#7b7d64;
+    --acid:#c46478;
+    --acid-dim:#a44f62;
     --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,"Liberation Mono",monospace;
   }
   *{box-sizing:border-box}
   html{scroll-behavior:smooth}
   body{
-    margin:0;background:var(--bg);color:var(--text);
+    margin:0;background:linear-gradient(180deg,#f3eda7 0%,#f8f6cf 100%);background-attachment:fixed;color:var(--text);
     font-family:var(--mono);font-size:14px;line-height:1.6;
     -webkit-font-smoothing:antialiased;
   }
   body::before{
     content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
     background-image:
-      linear-gradient(to right,rgba(255,255,255,.026) 1px,transparent 1px),
-      linear-gradient(to bottom,rgba(255,255,255,.026) 1px,transparent 1px);
+      linear-gradient(to right,rgba(29,30,23,.045) 1px,transparent 1px),
+      linear-gradient(to bottom,rgba(29,30,23,.045) 1px,transparent 1px);
     background-size:48px 48px;
     mask-image:linear-gradient(to bottom,#000 0%,rgba(0,0,0,.35) 60%,transparent 100%);
   }
@@ -39,7 +39,7 @@
 
   /* top bar */
   .topbar{
-    position:sticky;top:0;z-index:20;background:rgba(8,10,13,.86);
+    position:sticky;top:0;z-index:20;background:rgba(243,237,167,.88);
     backdrop-filter:blur(14px);border-bottom:1px solid var(--line-soft);
   }
   .topbar .wrap{height:68px;display:flex;align-items:center;justify-content:space-between;gap:24px}
@@ -56,7 +56,7 @@
     border:1px solid var(--acid);color:var(--acid);padding:8px 16px;font-size:11px;
     letter-spacing:.12em;text-transform:uppercase;transition:.18s;
   }
-  .top-cta:hover{background:var(--acid);color:#0a0d08}
+  .top-cta:hover{background:var(--acid);color:#fff}
 
   /* hero */
   .hero{padding:100px 0 88px;display:grid;grid-template-columns:minmax(0,1.7fr) minmax(280px,.85fr);gap:64px;align-items:center}
@@ -78,8 +78,8 @@
     border:1px solid var(--line);color:var(--text);transition:.18s;cursor:pointer;background:transparent;
   }
   .btn:hover{border-color:var(--muted)}
-  .btn-primary{background:var(--acid);border-color:var(--acid);color:#0a0d08;font-weight:700}
-  .btn-primary:hover{background:#dcff78;border-color:#dcff78}
+  .btn-primary{background:var(--acid);border-color:var(--acid);color:#fff;font-weight:700}
+  .btn-primary:hover{background:#d4778a;border-color:#d4778a}
   .btn-primary::after{content:"↓";font-size:15px;line-height:1}
   .hero-card{border:1px solid var(--line);background:var(--panel);padding:26px}
   .card-top{display:flex;justify-content:space-between;font-size:10px;letter-spacing:.2em;color:var(--dim);text-transform:uppercase;border-bottom:1px solid var(--line-soft);padding-bottom:14px}
@@ -102,7 +102,7 @@
   .ctrl{display:flex;flex-direction:column;gap:9px;min-width:0}
   .ctrl label{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--dim)}
   .ctrl input[type=text]{
-    width:min(360px,60vw);background:#080b0f;border:1px solid var(--line);color:var(--text);
+    width:min(360px,60vw);background:#fffdf0;border:1px solid var(--line);color:var(--text);
     padding:11px 13px;outline:none;
   }
   .ctrl input[type=text]:focus{border-color:var(--acid)}
@@ -115,7 +115,7 @@
   .seg{display:flex;border:1px solid var(--line)}
   .seg button{background:transparent;border:0;border-right:1px solid var(--line);color:var(--muted);padding:8px 11px;font-size:10px;letter-spacing:.1em;cursor:pointer}
   .seg button:last-child{border-right:0}
-  .seg button[aria-pressed=true]{background:var(--acid);color:#0a0d08}
+  .seg button[aria-pressed=true]{background:var(--acid);color:#fff}
   .mini-btn{background:transparent;border:1px solid var(--line);color:var(--muted);padding:9px 13px;font-size:10px;letter-spacing:.12em;cursor:pointer}
   .mini-btn:hover{border-color:var(--acid);color:var(--acid)}
   .stage{
@@ -129,11 +129,11 @@
   .stage.light{background:#eef1e9;background-image:
       linear-gradient(to right,rgba(0,0,0,.06) 1px,transparent 1px),
       linear-gradient(to bottom,rgba(0,0,0,.06) 1px,transparent 1px)}
-  .stage.lime{background:var(--acid);background-image:
+  .stage.lime{background:#c8ff3d;background-image:
       linear-gradient(to right,rgba(0,0,0,.08) 1px,transparent 1px),
       linear-gradient(to bottom,rgba(0,0,0,.08) 1px,transparent 1px)}
   .stage::after{
-    content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(200,255,61,.18);pointer-events:none;
+    content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:rgba(196,100,120,.35);pointer-events:none;
   }
   .stage.light::after,.stage.lime::after{background:rgba(0,0,0,.16)}
   .stage-text{
@@ -142,7 +142,7 @@
     word-break:break-all;position:relative;z-index:1;margin:0;
   }
   .stage-foot{display:flex;justify-content:space-between;gap:20px;padding:13px 24px;border-top:1px solid var(--line);font-size:10px;letter-spacing:.08em;color:var(--dim)}
-  .stage-foot .warn{color:#ffb86b}
+  .stage-foot .warn{color:var(--acid-dim)}
 
   /* glyph chart */
   .glyph-row{display:grid;grid-template-columns:132px 1fr;gap:20px;align-items:start;padding:18px 0;border-bottom:1px solid var(--line-soft)}
@@ -174,7 +174,7 @@
   .notes li::marker{color:var(--acid)}
   .notes code{color:var(--acid);background:none;font-family:var(--mono)}
   .download-box{
-    border:1px solid var(--acid-dim);background:linear-gradient(135deg,rgba(200,255,61,.09),rgba(200,255,61,0) 60%);
+    border:1px solid var(--acid-dim);background:linear-gradient(135deg,rgba(196,100,120,.13),rgba(196,100,120,0) 60%);
     padding:44px 40px;display:flex;align-items:center;justify-content:space-between;gap:30px;flex-wrap:wrap;
   }
   .download-box .d-title{font-family:"GridType PDU",var(--mono);font-size:clamp(38px,6vw,68px);color:var(--acid);line-height:1}
@@ -251,10 +251,12 @@
         <div class="ctrl">
           <label>Text color</label>
           <div class="swatches" id="swatches">
-            <button class="swatch" data-color="#c8ff3d" style="background:#c8ff3d" aria-label="Acid green" aria-pressed="true"></button>
-            <button class="swatch" data-color="#e8eef2" style="background:#e8eef2" aria-label="White" aria-pressed="false"></button>
-            <button class="swatch" data-color="#56d9ff" style="background:#56d9ff" aria-label="Cyan" aria-pressed="false"></button>
-            <button class="swatch" data-color="#11161c" style="background:#11161c" aria-label="Dark" aria-pressed="false"></button>
+            <button class="swatch" data-color="#C46478" style="background:#C46478" aria-label="A - Dusty rose" aria-pressed="true"></button>
+            <button class="swatch" data-color="#DBBB53" style="background:#DBBB53" aria-label="B - Ochre" aria-pressed="false"></button>
+            <button class="swatch" data-color="#53B8D2" style="background:#53B8D2" aria-label="C - Sky blue" aria-pressed="false"></button>
+            <button class="swatch" data-color="#D7C1D1" style="background:#D7C1D1" aria-label="D - Lilac" aria-pressed="false"></button>
+            <button class="swatch" data-color="#C59C57" style="background:#C59C57" aria-label="E - Sand" aria-pressed="false"></button>
+            <button class="swatch" data-color="#73B28C" style="background:#73B28C" aria-label="F - Sage green" aria-pressed="false"></button>
           </div>
         </div>
         <div class="ctrl">
@@ -415,7 +417,7 @@
 
   document.getElementById('resetBtn').addEventListener('click',function(){
     textInput.value='A One-Off Utopia'; sizeInput.value=96; trackInput.value=0;
-    stageText.style.color='#c8ff3d';
+    stageText.style.color='#C46478';
     swatches.children[0].setAttribute('aria-pressed','true');
     for (var i=1;i<swatches.children.length;i++) swatches.children[i].setAttribute('aria-pressed','false');
     bgSeg.children[0].setAttribute('aria-pressed','true');
